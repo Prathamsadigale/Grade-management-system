@@ -185,3 +185,8 @@ These tests confirm the system works correctly.
 The Grade Management System successfully demonstrates the use of Java fundamentals including arrays, control flow, and object-oriented programming.
 
 The project provides a strong foundation for building more advanced data management and reporting systems.
+
+
+How i face technical requirements :
+This project meets the technical requirements by using arrays and ArrayList to store student data and marks for multiple subjects. A menu-driven system is implemented using loops and switch-case for user interaction. Separate classes are used for better structure, where student data, grade calculation, and report generation are handled independently. The system calculates averages, assigns grades based on defined conditions, and generates reports including top performers and grade distribution. The program was tested with multiple student inputs to ensure correct functionality.
+
